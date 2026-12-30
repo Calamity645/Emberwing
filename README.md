@@ -7,7 +7,7 @@ A sleek, low-key browser that I built. It's based on Firefox.
 ## Get it
 
 1. Install [Firefox](https://www.firefox.com/). Emberwing runs on a copy of its engine.
-2. Download **Emberwing.exe** from the [latest release](https://github.com/Calamity645/Emberwing/releases/latest) and open it.
+2. Download [**Emberwing.exe**](https://github.com/Calamity645/Emberwing/raw/main/Emberwing.exe) and open it.
 
 It's for Windows. Windows may warn you the first time, because the app isn't signed.
 
